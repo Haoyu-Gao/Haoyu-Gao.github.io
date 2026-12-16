@@ -93,19 +93,6 @@
       "label": "Melbourne, Australia"
     },
     {
-      "lat": 37.4,
-      "lon": -122,
-      "city": "Santa Clara",
-      "cc": "US",
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-12-16",
-      "recent": 6,
-      "x": 161.1,
-      "y": 146.1,
-      "r": 7.8,
-      "label": "Santa Clara, United States"
-    },
-    {
       "lat": -27.5,
       "lon": 153,
       "city": "Brisbane",
@@ -119,6 +106,19 @@
       "label": "Brisbane, Australia"
     },
     {
+      "lat": 37.4,
+      "lon": -122,
+      "city": "Santa Clara",
+      "cc": "US",
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-12-16",
+      "recent": 5,
+      "x": 161.1,
+      "y": 146.1,
+      "r": 7.2,
+      "label": "Santa Clara, United States"
+    },
+    {
       "lat": 41.3,
       "lon": -95.9,
       "city": "Council Bluffs",
@@ -130,6 +130,19 @@
       "y": 135.3,
       "r": 6.4,
       "label": "Council Bluffs, United States"
+    },
+    {
+      "lat": 19.2,
+      "lon": 73,
+      "city": "Thane",
+      "cc": "IN",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-16",
+      "recent": 2,
+      "x": 702.8,
+      "y": 196.7,
+      "r": 4.5,
+      "label": "Thane, India"
     },
     {
       "lat": 35.6,
@@ -273,19 +286,6 @@
       "y": 177.5,
       "r": 4,
       "label": "Wenquan, China"
-    },
-    {
-      "lat": 19.2,
-      "lon": 73,
-      "city": "Thane",
-      "cc": "IN",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-16",
-      "recent": 1,
-      "x": 702.8,
-      "y": 196.7,
-      "r": 4,
-      "label": "Thane, India"
     },
     {
       "lat": 35.7,
