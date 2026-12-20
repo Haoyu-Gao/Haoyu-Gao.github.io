@@ -9,12 +9,12 @@ redirect_from:
 
 {% include base_path %}
 
-<p><i class="fas fa-fw fa-file-pdf"></i> <a href="https://haoyu-gao.github.io/files/Haoyu_Gao_CV_2026_11.pdf">Download Full CV (PDF)</a></p>
+<p><i class="fas fa-fw fa-file-pdf"></i> <a href="https://haoyu-gao.github.io/files/Haoyu_Gao_CV_2026_12.pdf">Download Full CV (PDF)</a></p>
 
 ## Education
 
-* **Ph.D in Engineering and IT**, the University of Melbourne, Jan 2023 – Dec 2026 (Expected)
-  * Supervisors: A/Prof. Christoph Treude and Dr. Mansooreh Zahedi
+* **Ph.D in Engineering and IT**, the University of Melbourne, Jan 2023 – Dec 2026
+  * Supervisors: Dr. Mansooreh Zahedi and A/Prof. Christoph Treude
   * Research Topic: Understanding and Maintaining Documentation in Fast-Evolving Software Ecosystems
 * **M.S. in Information Technology**, the University of Melbourne, Feb 2021 – Dec 2022
   * WAM: 86.7/100
@@ -45,6 +45,7 @@ redirect_from:
 ## Services and Activities
 
 **Journal Review**
+* IEEE Transactions on Software Engineering
 * Empirical Software Engineering Journal
 * Journal of Systems and Software
 * Automated Software Engineering Journal

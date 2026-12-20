@@ -3,9 +3,9 @@ title: "From Registry to Repository: How AI Agent Skills Are Written, Adapted, a
 collection: publications
 permalink: /publication/agent-skills
 date: 2026-07-01
-venue: 'arXiv preprint'
+venue: 'ICSE 2027'
 paperurl: 'https://arxiv.org/abs/2607.00911'
-citation: 'Haoyu Gao, Jai Lal Lulla, Hong Yi Lin, Sebastian Baltes, Christoph Treude, and Mansooreh Zahedi. 2026. From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained. arXiv:2607.00911.'
+citation: 'Haoyu Gao, Jai Lal Lulla, Hong Yi Lin, Sebastian Baltes, Christoph Treude, and Mansooreh Zahedi. 2027. From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained. In ICSE 2027: International Conference on Software Engineering.'
 ---
 
 [Download PDF from arXiv](https://arxiv.org/pdf/2607.00911)

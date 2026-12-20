@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Haoyu Gao"
 title_separator          : "-"
 name                     : &name "Haoyu Gao"
-description              : &description "PhD candidate at the University of Melbourne, researching documentation maintenance and knowledge acquisition in software engineering."
+description              : &description "PhD from the University of Melbourne, researching documentation maintenance and knowledge acquisition in software engineering."
 url                      : https://haoyu-gao.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -88,7 +88,7 @@ analytics:
 author:
   name             : "Haoyu Gao"
   avatar           : "my_new_photo.png"
-  bio              : "I am currently a PhD candidate at the University of Melbourne"
+  bio              : "PhD from the University of Melbourne"
   location         : "Melbourne, Victoria, Australia"
   employer         :
   pubmed           :

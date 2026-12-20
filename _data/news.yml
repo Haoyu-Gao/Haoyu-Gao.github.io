@@ -4,6 +4,9 @@
 #  Only two fields — no HTML needed. Markdown (**bold**, [links](url)) works.
 # =====================================================================
 
+- date: "Dec 2026"
+  text: 'Paper accepted at **ICSE''27** — "From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained" 📄'
+
 - date: "Jul 2026"
   text: 'Paper accepted at **EMSE** — "AI Failures in the Eyes of the Downstream Developer: A First Look at Concerns, Practices, and Challenges" 📄'
 

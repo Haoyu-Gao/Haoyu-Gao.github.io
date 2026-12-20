@@ -1,7 +1,7 @@
 ---
 permalink: /
-title: "Haoyu Gao — PhD Candidate at the University of Melbourne"
-excerpt: "PhD candidate researching documentation maintenance and knowledge acquisition in software engineering at the University of Melbourne."
+title: "Haoyu Gao — PhD, University of Melbourne"
+excerpt: "PhD from the University of Melbourne researching documentation maintenance and knowledge acquisition in software engineering."
 author_profile: false
 redirect_from: 
   - /about/
@@ -65,7 +65,7 @@ redirect_from:
   <img class="home-hero__avatar" src="/images/my_new_photo.png" alt="Haoyu Gao">
   <div class="home-hero__body">
     <div class="home-hero__name">Haoyu Gao</div>
-    <div class="home-hero__role">PhD Candidate · Software Engineering · University of Melbourne</div>
+    <div class="home-hero__role">PhD · Software Engineering · University of Melbourne</div>
     <p class="home-hero__tagline">I study how developers create, maintain, and communicate software knowledge — to each other and, increasingly, to AI agents.</p>
     <div class="home-hero__tags">
       <span class="research-tag">Documentation Maintenance</span>
@@ -75,7 +75,7 @@ redirect_from:
       <span class="research-tag">ML for SE</span>
     </div>
     <div class="home-hero__cta">
-      <a class="btn-primary" href="https://haoyu-gao.github.io/files/Haoyu_Gao_CV_2026_11.pdf"><i class="fas fa-file-pdf"></i> CV</a>
+      <a class="btn-primary" href="https://haoyu-gao.github.io/files/Haoyu_Gao_CV_2026_12.pdf"><i class="fas fa-file-pdf"></i> CV</a>
       <a class="btn-ghost" href="https://scholar.google.com/citations?user=vSm1V54AAAAJ&hl=en"><i class="fas fa-graduation-cap"></i> Scholar</a>
       <a class="btn-ghost" href="https://github.com/Haoyu-Gao"><i class="fab fa-github"></i> GitHub</a>
       <a class="btn-ghost" href="mailto:haoyug1@student.unimelb.edu.au"><i class="fas fa-envelope"></i> Email</a>
@@ -87,7 +87,7 @@ redirect_from:
 <div class="section-block">
 <h2>About Me</h2>
 
-<p>I am currently a fourth-year PhD student at the <a href="https://www.unimelb.edu.au/">University of Melbourne</a> (started from Jan 2023). I am supervised by A/Prof <a href="https://ctreude.ca/">Christoph Treude</a> and Dr. <a href="https://scholar.google.dk/citations?user=-mrcwTwAAAAJ&hl=en">Mansooreh Zahedi</a>.</p>
+<p>I hold a PhD in Engineering and IT from the <a href="https://www.unimelb.edu.au/">University of Melbourne</a> (Jan 2023 – Dec 2026), supervised by Dr. <a href="https://scholar.google.dk/citations?user=-mrcwTwAAAAJ&hl=en">Mansooreh Zahedi</a> and A/Prof <a href="https://ctreude.ca/">Christoph Treude</a>.</p>
 
 <p>My research intersects empirical and automated software engineering, focusing on improving how developers create, maintain, and use software documentation. I study documentation as a socio-technical artefact, combining repository mining, qualitative methods, and machine learning. With the rise of LLMs, my work is pivoting towards human–AI interaction, specifically examining how development knowledge is communicated to AI agents.</p>
 
@@ -113,6 +113,14 @@ redirect_from:
 <h2>Publications</h2>
 
 <h3 style="margin-top: 0.5em; margin-bottom: 0.8em; font-size: 1.1em; color: #374151;">Published</h3>
+
+<div class="pub-card">
+  <span class="pub-venue pub-venue--icse">ICSE'27</span>
+  <div class="pub-title"><a href="https://arxiv.org/abs/2607.00911">From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained</a></div>
+  <div class="pub-authors"><strong>H. Gao</strong>, J. Lulla, H. Lin, S. Baltes, C. Treude, and M. Zahedi</div>
+  <div class="pub-venue-text">ICSE'27: International Conference on Software Engineering, 2027 (CORE A*)</div>
+  <div class="pub-links"><a href="https://arxiv.org/pdf/2607.00911"><i class="fas fa-file-pdf"></i> PDF</a><a href="https://arxiv.org/abs/2607.00911"><i class="fas fa-archive"></i> arXiv</a></div>
+</div>
 
 <div class="pub-card">
   <span class="pub-venue pub-venue--msr">MSR'26</span>
@@ -211,14 +219,10 @@ redirect_from:
   <div class="pub-authors">L. Salerno, <strong>H. Gao</strong>, G. Gay, A. Serebrenik, and P. Leitner</div>
 </div>
 
-<h3 style="margin-top: 1.5em; margin-bottom: 0.8em; font-size: 1.1em; color: #374151;">Preprints</h3>
-
-<div class="pub-card pub-card--preprint">
-  <span class="pub-venue pub-venue--preprint">arXiv'26</span>
-  <div class="pub-title"><a href="https://arxiv.org/abs/2607.00911">From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained</a></div>
-  <div class="pub-authors"><strong>H. Gao</strong>, J. Lulla, H. Lin, S. Baltes, C. Treude, and M. Zahedi</div>
-  <div class="pub-venue-text">arXiv preprint, July 2026</div>
-  <div class="pub-links"><a href="https://arxiv.org/pdf/2607.00911"><i class="fas fa-file-pdf"></i> PDF</a><a href="https://arxiv.org/abs/2607.00911"><i class="fas fa-archive"></i> arXiv</a></div>
+<div class="pub-card pub-card--submission">
+  <span class="pub-venue pub-venue--submission">Under Submission</span>
+  <div class="pub-title">ProbeFuse: Probing-Guided Fusion of Functional Modules from Code Pre-Trained Models for Classification Tasks</div>
+  <div class="pub-authors">Y. Zhao, L. Gong, Z. Huang, J. Xie, <strong>H. Gao</strong>, and C. Treude</div>
 </div>
 
 </div>
@@ -231,7 +235,7 @@ redirect_from:
   <p>If you would like to collaborate, feel free to reach out by sending an email :)</p>
   <p><i class="fas fa-fw fa-envelope"></i> haoyug1@student.unimelb.edu.au</p>
   <p><i class="fas fa-fw fa-map-marker-alt"></i> 700 Swanston St, Carlton VIC 3053, Victoria, Australia</p>
-  <p><i class="fas fa-fw fa-file-pdf"></i> <a href="https://haoyu-gao.github.io/files/Haoyu_Gao_CV_2026_11.pdf">Download CV (PDF)</a></p>
+  <p><i class="fas fa-fw fa-file-pdf"></i> <a href="https://haoyu-gao.github.io/files/Haoyu_Gao_CV_2026_12.pdf">Download CV (PDF)</a></p>
 </div>
 </div>
 
