@@ -123,6 +123,13 @@ redirect_from:
 </div>
 
 <div class="pub-card">
+  <span class="pub-venue pub-venue--agent">AGENT'27</span>
+  <div class="pub-title">(No) Separation of Concerns: Philosophical Concerns about Agent Ethics and Implications for SE Practitioners</div>
+  <div class="pub-authors">M. Cheong, S. Baltes, J. Byrne, <strong>H. Gao</strong>, R. Kula, S. Rosenstock, C. Treude, and M. Zahedi</div>
+  <div class="pub-venue-text">AGENT'27: International Workshop on Agentic Engineering, 2027</div>
+</div>
+
+<div class="pub-card">
   <span class="pub-venue pub-venue--msr">MSR'26</span>
   <div class="pub-title"><a href="https://arxiv.org/abs/2601.13754">On Autopilot? An Empirical Study of Human-AI Teaming and Review Practices in Open Source</a></div>
   <div class="pub-authors"><strong>H. Gao</strong>, P. Banyongrakkul, H. Guan, M. Zahedi, C. Treude</div>
@@ -205,12 +212,6 @@ redirect_from:
   <span class="pub-venue pub-venue--submission">Under Submission</span>
   <div class="pub-title">Ethics by Configuration: AI Ethics Principles in Coding Agent Instructions</div>
   <div class="pub-authors"><strong>H. Gao</strong>, P. Banyongrakkul, M. Cheong, C. Treude, S. Baltes, and M. Zahedi</div>
-</div>
-
-<div class="pub-card pub-card--submission">
-  <span class="pub-venue pub-venue--submission">Under Submission</span>
-  <div class="pub-title">(No) Separation of Concerns: Philosophical Concerns about Agent Ethics and Implications for SE Practitioners</div>
-  <div class="pub-authors">M. Cheong, S. Baltes, J. Byrne, <strong>H. Gao</strong>, R. Kula, S. Rosenstock, C. Treude, and M. Zahedi</div>
 </div>
 
 <div class="pub-card pub-card--submission">
